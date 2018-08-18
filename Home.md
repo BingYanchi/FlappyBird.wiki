@@ -1,3 +1,4 @@
+### FlappyBird Wiki
 ## 中文
 欢迎来到FlappyBird wiki！
 
