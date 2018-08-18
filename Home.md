@@ -1,3 +1,15 @@
+## 中文
+欢迎来到FlappyBird wiki！
+
+FlappyBird导入pygame，你必须安装pygame。
+您可以输入“pip install pygame”进行安装。
+
+这是一个简单的游戏。用鼠标点击控制飞鸟。
+尽量不让它碰到移动的水管。
+
+完毕！
+
+## Englist
 Welcome to the FlappyBird wiki!
 
 FlappyBird import pygame, you must install pygame.
