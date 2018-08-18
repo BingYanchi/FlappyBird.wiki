@@ -7,8 +7,6 @@ FlappyBird 导入 pygame，你必须安装 pygame。 您可以在cmd中输入“
 ### 玩法
 使用鼠标点击控制小鸟飞行，避免小鸟撞上水管或地面，使用空格键重新开始
 
-完毕！
-
 ## 繁體中文
 歡迎來到 FlappyBird wiki！
 
@@ -18,39 +16,29 @@ FlappyBird 導入 pygame，你必須安裝 pygame。您可以在cmd中輸入“p
 ### 玩法
 使用鼠標點擊控制小鳥飛行，避免小鳥撞上水管或地面，使用空格鍵重新開始
 
-完畢！
-
 ## Englist
 Welcome to the FlappyBird wiki!
 
-FlappyBird import pygame, you must install pygame.
-You can enter "pip install pygame"in cmd to install it.
+### Precautions
+FlappyBird Import pygame, you must install pygame. You can install it by typing "pip install pygame" in cmd.
 
-It is a easy game.A flying bird, using a mouse click to control.
-Try not to let it hit the moving water pipe.
-
-I guess you will never forget to install python.
-
-Over!
+### Play
+Use the mouse to control the bird flight, avoid the bird hitting the water pipe or the ground, use the space bar to start over.
 
 ## 日本語
 FlappyBird wikiへようこそ！
 
-FlappyBird import pygameをインストールするには、pygameをインストールする必要があります。cmdに "pip install pygame"と入力するとインストールできます。
+### 予防措置
+FlappyBird Pygameをインポートするには、pygameをインストールする必要があります。cmdに "pip install pygame"と入力するとインストールできます。
 
-それは簡単なゲームです。マウスのクリックを使って飛行する鳥です。動きのある水道管に当たらないようにしてください。
-
-あなたはPythonをインストールすることを決して忘れないでしょう。
-
-オーバー！
+### 遊ぶ
+マウスを使用して鳥の飛行を制御し、鳥が水道管や地面にぶつかるのを避け、スペースバーを使い始める。
 
 ## 한국어
 FlappyBird 위키에 오신 것을 환영합니다!
 
-FlappyBird 가져 오기 pygame, 당신은 pygame을 설치해야합니다.
-cmd에 "pip install pygame"을 입력하여 설치할 수 있습니다.
+### 예방 조치
+FlappyBird 가져 오기 pygame, pygame을 설치해야합니다. cmd에 "pip install pygame"을 입력하여 설치할 수 있습니다.
 
-그것은 쉬운 게임입니다. 마우스를 사용하여 날아 다니는 새는 제어 할 수 있습니다.
-움직이는 수도관에 닿지 않도록하십시오.
-
-파이썬을 설치하는 것을 잊지 않을 것입니다.
+### 놀이
+마우스를 사용하여 새의 비행을 제어하고, 새가 물 파이프 나 땅에 부딪치지 않게하고 스페이스 바를 다시 시작합니다.
