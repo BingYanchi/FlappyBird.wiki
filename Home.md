@@ -1,4 +1,3 @@
-### FlappyBird Wiki
 ## 简体中文
 欢迎来到FlappyBird wiki！
 
