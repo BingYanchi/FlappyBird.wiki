@@ -1,5 +1,5 @@
 ## 简体中文
-欢迎来到FlappyBird wiki！
+欢迎来到 FlappyBird wiki！
 
 FlappyBird导入pygame，你必须安装pygame。
 您可以在cmd中输入“pip install pygame”进行安装。
@@ -12,7 +12,7 @@ FlappyBird导入pygame，你必须安装pygame。
 完毕！
 
 ## 繁體中文
-歡迎來到FlappyBird wiki！
+歡迎來到 FlappyBird wiki！
 
 FlappyBird導入pygame，你必須安裝pygame。您可以在cmd中輸入“pip install pygame”進行安裝。
 
