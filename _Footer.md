@@ -1,1 +1,1 @@
-# CC BY-NC BY 4.0
+CC BY-NC BY 4.0
