@@ -1,1 +1,1 @@
-You can go to our official website for more content:[http://www.yistars.net](http://www.yistars.net)
+You can go to our official website for more content : [http://www.yistars.net](http://www.yistars.net)
