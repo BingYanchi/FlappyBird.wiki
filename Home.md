@@ -1,10 +1,10 @@
 ## 选择你的语言 Choose your language
-简体中文
+[简体中文](https://github.com/BingFenghan/FlappyBird/wiki/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)
 
+[繁體中文](https://github.com/BingFenghan/FlappyBird/wiki/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87)
 
+[English](https://github.com/BingFenghan/FlappyBird/wiki/English)
 
-English
+[日本語](https://github.com/BingFenghan/FlappyBird/wiki/%E6%97%A5%E6%9C%AC%E8%AA%9E)
 
-日本語
-
-한국어
+[한국어](https://github.com/BingFenghan/FlappyBird/wiki/%ED%95%9C%EA%B5%AD%EC%96%B4)
