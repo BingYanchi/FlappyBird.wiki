@@ -1,2 +1,5 @@
-CC BY-NC 4.0
-<a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/4.0/80x15.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/">Creative Commons Attribution-NonCommercial 4.0 International License</a>
+您可以前往我们的官方网站获取更多内容：[http://www.yistars.net](http://www.yistars.net)
+您可以前往我們的官方網站獲取更多內容：[http://www.yistars.net](http://www.yistars.net)
+You can go to our official website for more content:[http://www.yistars.net](http://www.yistars.net)
+より多くのコンテンツを入手するには、公式サイトをご覧ください:[http://www.yistars.net](http://www.yistars.net)
+더 많은 내용을 보려면 공식 웹 사이트를 방문하십시오:[http://www.yistars.net](http://www.yistars.net)
