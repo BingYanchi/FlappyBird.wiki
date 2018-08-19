@@ -3,6 +3,8 @@
 
 [繁體中文](https://github.com/BingFenghan/FlappyBird/wiki/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87)
 
+[русский](https://github.com/BingFenghan/FlappyBird/wiki/%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9)
+
 [English](https://github.com/BingFenghan/FlappyBird/wiki/English)
 
 [日本語](https://github.com/BingFenghan/FlappyBird/wiki/%E6%97%A5%E6%9C%AC%E8%AA%9E)
