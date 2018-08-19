@@ -2,7 +2,7 @@
 欢迎来到 FlappyBird wiki！
 
 ### 注意事项
-FlappyBird 导入 pygame，你必须安装 pygame。 您可以在cmd中输入“pip install pygame”进行安装。
+FlappyBird 使用 pygame 工具包，你必须安装 pygame。 您可以在cmd中输入“pip install pygame”进行安装。
 
 ### 玩法
 使用鼠标点击控制小鸟飞行，避免小鸟撞上水管或地面，使用空格键重新开始
@@ -11,18 +11,18 @@ FlappyBird 导入 pygame，你必须安装 pygame。 您可以在cmd中输入“
 歡迎來到 FlappyBird wiki！
 
 ### 注意事項
-FlappyBird 導入 pygame，你必須安裝 pygame。您可以在cmd中輸入“pip install pygame”進行安裝。
+FlappyBird 使用 pygame 組件包，你必須安裝 pygame。您可以在cmd中輸入“pip install pygame”進行安裝。
 
 ### 玩法
-使用鼠標點擊控制小鳥飛行，避免小鳥撞上水管或地面，使用空格鍵重新開始
+使用滑鼠點擊控制小鳥飛行，避免小鳥撞上水管或地面，使用空格鍵重新開始
 
-## Englist
+## English
 Welcome to the FlappyBird wiki!
 
 ### Precautions
 FlappyBird Import pygame, you must install pygame. You can install it by typing "pip install pygame" in cmd.
 
-### Play
+### How To Play
 Use the mouse to control the bird flight, avoid the bird hitting the water pipe or the ground, use the space bar to start over.
 
 ## 日本語
