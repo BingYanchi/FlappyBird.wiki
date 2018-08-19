@@ -7,6 +7,8 @@
 
 [English](https://github.com/BingFenghan/FlappyBird/wiki/English)
 
+[Français](https://github.com/BingFenghan/FlappyBird/wiki/Fran%C3%A7ais)
+
 [日本語](https://github.com/BingFenghan/FlappyBird/wiki/%E6%97%A5%E6%9C%AC%E8%AA%9E)
 
 [한국어](https://github.com/BingFenghan/FlappyBird/wiki/%ED%95%9C%EA%B5%AD%EC%96%B4)
