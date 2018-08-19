@@ -1,5 +1,1 @@
-您可以前往我们的官方网站获取更多内容：[http://www.yistars.net](http://www.yistars.net)
-您可以前往我們的官方網站獲取更多內容：[http://www.yistars.net](http://www.yistars.net)
 You can go to our official website for more content:[http://www.yistars.net](http://www.yistars.net)
-より多くのコンテンツを入手するには、公式サイトをご覧ください:[http://www.yistars.net](http://www.yistars.net)
-더 많은 내용을 보려면 공식 웹 사이트를 방문하십시오:[http://www.yistars.net](http://www.yistars.net)
