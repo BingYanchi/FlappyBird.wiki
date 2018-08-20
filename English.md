@@ -2,7 +2,7 @@ Welcome to the FlappyBird wiki!
 
 ## Ready to work
 ### 1.Installing Python
-Go to Python's official website: [https://www.python.org] (https://www.python.org) Download the appropriate version and follow the installer prompts to install
+Go to Python's official website: [https://www.python.org](https://www.python.org) Download the appropriate version and follow the installer prompts to install
 ### 2.Installing Pygame
 Windows: Open the terminal with Win+R, type cmd and press OK. Enter "pip install pygame" in the terminal and press Enter to wait for the installation to complete.
 
